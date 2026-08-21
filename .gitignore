@@ -1,0 +1,27 @@
+# Environments
+.env
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Crawled Data (Local output)
+data/raw/
+data/processed/
+reports/resend_send_log.csv
